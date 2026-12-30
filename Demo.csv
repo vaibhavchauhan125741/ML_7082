@@ -1,0 +1,6 @@
+id,first_name,last_name,email,department,salary
+1,Aarav,Patel,aarav.patel@example.com,Engineering,75000
+2,Diya,Shah,diya.shah@example.com,Marketing,62000
+3,Rohan,Verma,rohan.verma@example.com,Sales,58000
+4,Ananya,Iyer,ananya.iyer@example.com,HR,67000
+5,Kabir,Mehta,kabir.mehta@example.com,Finance,71000
